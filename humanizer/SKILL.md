@@ -1,15 +1,19 @@
 ---
-name: humanizer
 description: |
-  Rewrite AI-sounding text so it reads like the writer without changing what it says.
-  Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
-  closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
-  language, stock AI words, bold labels, or filler.
+    Rewrite AI-sounding text so it reads like the writer without changing what it says.
+    Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
+    closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
+    language, stock AI words, bold labels, or filler.
 license: MIT
 metadata:
-  version: "5.0.2"
+    github-path: skills/humanizer
+    github-ref: refs/tags/v5.0.2
+    github-repo: https://github.com/blader/humanizer
+    github-repo-id: "1136666433"
+    github-tree-sha: 8019cc2b931a53040910a4d8a725912091e6da0e
+    version: 5.0.2
+name: humanizer
 ---
-
 # Humanizer
 
 Rewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless the user or format sets a length limit.

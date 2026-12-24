@@ -1,5 +1,5 @@
 ---
-name: latex-document-skill
+name: latex
 description: >
   Create, edit, compile and debug LaTeX documents, with PDF output and PNG
   previews. Use for any .tex file, a LaTeX or pdflatex error, or a request for a

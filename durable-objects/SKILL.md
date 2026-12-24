@@ -1,8 +1,13 @@
 ---
-name: durable-objects
 description: Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.
+metadata:
+    github-path: skills/durable-objects
+    github-ref: refs/heads/main
+    github-repo: https://github.com/cloudflare/skills
+    github-repo-id: "1113922795"
+    github-tree-sha: d6a4d7ccb05288d44da0cfc27ce13976bdf44df9
+name: durable-objects
 ---
-
 # Durable Objects
 
 Build stateful, coordinated applications on Cloudflare's edge using Durable Objects.

@@ -1,11 +1,15 @@
 ---
-name: diagram-design
 description: Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding.
 license: MIT
 metadata:
-  version: "2.6"
+    github-path: skills/diagram-design
+    github-ref: refs/heads/main
+    github-repo: https://github.com/cathrynlavery/diagram-design
+    github-repo-id: "1212769188"
+    github-tree-sha: b32b57aa678c3a2b081fc47b78582cf8e7211333
+    version: "2.6"
+name: diagram-design
 ---
-
 # Diagram Design
 
 Create diagrams as self-contained HTML files with inline SVG and an editorial design system.
