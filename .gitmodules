@@ -1,0 +1,40 @@
+[submodule "cpp"]
+	path = .upstream/cpp
+	url = https://github.com/DiamonDinoia/skill-cpp.git
+	shallow = true
+[submodule "diagram-design"]
+	path = .upstream/diagram-design
+	url = https://github.com/cathrynlavery/diagram-design.git
+	shallow = true
+[submodule "drawio"]
+	path = .upstream/drawio
+	url = https://github.com/tednaleid/claude-plugins.git
+	shallow = true
+[submodule "durable-objects"]
+	path = .upstream/durable-objects
+	url = https://github.com/cloudflare/skills.git
+	shallow = true
+[submodule "dwarf-expert"]
+	path = .upstream/dwarf-expert
+	url = https://github.com/trailofbits/skills.git
+	shallow = true
+[submodule "frontend-design"]
+	path = .upstream/frontend-design
+	url = https://github.com/anthropics/skills.git
+	shallow = true
+[submodule "handoff"]
+	path = .upstream/handoff
+	url = https://github.com/mattpocock/skills.git
+	shallow = true
+[submodule "humanizer"]
+	path = .upstream/humanizer
+	url = https://github.com/blader/humanizer.git
+	shallow = true
+[submodule "ponytail"]
+	path = .upstream/ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+	shallow = true
+[submodule "systematic-debugging"]
+	path = .upstream/systematic-debugging
+	url = https://github.com/obra/superpowers.git
+	shallow = true

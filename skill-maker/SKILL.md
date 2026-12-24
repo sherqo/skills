@@ -55,9 +55,18 @@ Never loosen permissions for these runs. If one isn't allowed to write files, as
 
 ## From the internet
 
-Find one with `gh skill search <topic>`. Stars mean little, so read every file before copying: look for hidden instructions, downloads, and tools it approves for itself. The licence must allow sharing. Copy the licence file, and put the source and commit in the README.
+Find one with `gh skill search <topic>`. Stars mean little, so read every file before adding: look for hidden instructions, downloads, and tools it approves for itself. The licence must allow sharing. Then link it, from my skills folder:
+
+```bash
+git submodule add --depth 1 --name <name> https://github.com/OWNER/REPO .upstream/<name>
+git config -f .gitmodules submodule.<name>.shallow true
+ln -s .upstream/<name>/path/to/skill <name>
+```
+
+Copy it instead of linking only when it needs a change to work for me, or when it writes into its own folder. Then add its path to `copies` in `../update.sh`, and list the change under "What I edited" in the README.
 
 ## Update
 
-- Skills with a `github-repo` line in their header: `gh skill update --all --dry-run --dir ..`, then the same without `--dry-run`. Always keep `--all`. Read the whole `git diff`, then put the new commit in the README.
-- The others were edited or can't be tracked. Compare the commit in the README with the newest one, bring over only what helps, and keep the edits listed under "What I edited".
+Run `../update.sh`. It gets everyone's newest version, checks it, commits and pushes. Then read the changes it lists and tell me in a line or two what is new, and if anything looks wrong.
+
+For each `KEPT OLD`, read their change and tell me why it was held back. If it only clashes with an edit of mine, merge it by hand. If the skill now approves its own tools or runs commands by itself, ask me.
