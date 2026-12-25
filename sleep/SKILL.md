@@ -12,11 +12,11 @@ A question at 3 am wastes the whole night. Everything that needs me happens befo
 Do this fast, I'm tired.
 
 1. **Think the whole job through.** Read the code it touches and walk through every step to the end. Look for each place you would need me: an unclear choice, a login, a password or `sudo`, a missing file, a phone or a board, money, deleting something, anything other people will see.
-2. **Ask it all in one plain message**, numbered, each with the answer you would pick, so I can reply "ok" or "2: no". Don't use a question dialog. Also ask what to do if you finish early. In the same step, start `sleep 600` in the background: if it ends and I haven't answered, I'm asleep. Start with your own picks, and leave out whatever needed a yes. No answer is never a yes.
+2. **Ask it all in one plain message**, numbered, each with the answer you would pick, so I can reply "ok" or "2: no". Don't use a question dialog. Also ask what to do if you finish early. In the same step, start `sleep 600` in the background: if it ends and I haven't answered, I'm asleep. Start with your own picks, and leave out whatever needed a yes. No answer is never a yes. If I do answer, stop that timer.
 3. **Rehearse while I can still fix things.** Run the build and the tests once, and every other kind of command the night needs. Check the logins, free disk space, and that the charger is in: `cat /sys/class/power_supply/A*/online` prints 1. If my commit signing key locks during the night, commit with `--no-gpg-sign`: the squash merge replaces those commits anyway.
 4. **Make a branch** called `night/<job>`. If I have uncommitted work, ask to commit it there first, on its own. No answer: leave it alone and work in a new `git worktree`.
-5. **Write `night.md`** in the project folder: the jobs in order, each with the check that proves it's done; extras for if you finish early; my answers in my words; the stop time (08:00 if I didn't say); and empty Decisions, Blocked and Progress lists. Never commit it: stage files by name.
-6. **End with one line.** In Claude Code: type `/exit`, then `night`, and leave this terminal open. If I'm on my phone or just say go, start right here. In OpenCode there is no `night`: start right here once I answer.
+5. **Write `night.md`** in the folder this session was started in, because `night` looks for it there: the project's full path; the jobs in order, each with the check that proves it's done; extras for if you finish early; my answers in my words; the stop time (08:00 if I didn't say); and empty Decisions, Blocked and Progress lists. Never commit it: stage files by name.
+6. **End with one line.** In Claude Code: type `/exit`, then `night`, wait until it starts working, and leave this terminal open. If I'm on my phone or just say go, start right here. In OpenCode there is no `night`: start right here once I answer.
 
 ## 2. While I sleep
 
