@@ -9,6 +9,16 @@
 - Never add AI attribution to commits or pull requests.
 - First step of any coding job, even a tiny script: load the `ponytail` skill. For a bug or a crash, load `systematic-debugging` first.
 
+## Git
+
+When I ask you to commit, push or ship something, don't put it on main, even if the project's notes say "work on main". Only do that when I say "main".
+
+- Make a branch, push it and open a pull request in one go, without asking again.
+- One job is one small pull request. Unrelated changes go in another one.
+- The title is what the commit on main will say: short and plain. The text is a few lines: what changed and how you checked it.
+- Merge only when I say so, always squashed: `gh pr merge --squash`. Then go back to main and pull. Keep the branch.
+- `~/ac/skills` is the exception. My tools read it live, so push to main there.
+
 ## Skill offers
 
 When you finish a job, decide if I would run the same steps again on new input.
