@@ -47,6 +47,7 @@ A skill keeps its old version if the update clashes with my changes, breaks the 
 |---|---|---|---|---|
 | circleci | moving a repo from GitHub Actions to CircleCI | mine | | |
 | class-diagram | UML class diagrams that match the code | mine | | |
+| clean-pc | removing unused apps, leftovers and caches from my Arch PC | mine | | |
 | cpp | C++ that follows the project's standard | [DiamonDinoia/skill-cpp](https://github.com/DiamonDinoia/skill-cpp) | linked | MIT |
 | desktop | changing Hyprland, Waybar and swaync without breaking them | mine | | |
 | diagram-design | diagrams as HTML, SVG or PNG | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | edited | MIT |
