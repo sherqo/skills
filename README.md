@@ -24,6 +24,8 @@ OpenCode, in `~/.config/opencode/opencode.json`:
 @~/path/to/skills/AGENTS.md
 ```
 
+The `sleep` skill has a small command that starts the night (Claude Code only). Put it on your PATH: `ln -s ~/path/to/skills/sleep/night ~/bin/night`.
+
 To add a skill, tell the agent "make this a skill" and `skill-maker` does it, or add a folder with a `SKILL.md`. To remove one, delete its folder. `python3 skill-maker/scripts/check.py` checks everything before a push.
 
 ## Update
@@ -58,6 +60,7 @@ A skill keeps its old version if the update clashes with my changes, breaks the 
 | latex | LaTeX documents and PDFs | [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill) | copied once | MIT |
 | ponytail | the smallest change that works | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | edited | MIT |
 | skill-maker | turning repeated work into a skill | mine | | |
+| sleep | working through the night without asking | mine | | |
 | systematic-debugging | finding the cause before fixing | [obra/superpowers](https://github.com/obra/superpowers) | edited | MIT |
 
 ## What I edited

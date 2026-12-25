@@ -1,0 +1,13 @@
+#!/bin/sh
+# Continues the last Claude session in this folder and works through night.md until it's finished.
+# Nothing can wait for an answer: what would ask me is refused, and so are pushes and deploys.
+[ -f night.md ] || { echo "There's no night.md here. First tell Claude you're going to sleep."; exit 1; }
+exec claude --continue --permission-mode auto --settings '{"permissions": {
+  "denyInsteadOfPrompting": true,
+  "deny": [
+    "Bash(git push *)", "Bash(git -C * push *)",
+    "Bash(gh pr create *)", "Bash(gh pr merge *)", "Bash(gh release *)", "Bash(gh workflow run *)",
+    "Bash(gh repo create *)", "Bash(gh repo edit *)", "Bash(gh repo delete *)",
+    "Bash(wrangler deploy *)", "Bash(npx wrangler deploy *)", "Bash(bunx wrangler deploy *)",
+    "Bash(npm run deploy *)", "Bash(bun run deploy *)", "Bash(vercel *)", "Bash(npm publish *)"
+  ]}}' "/goal Finish the night: load the sleep skill, follow its part 2 and work through night.md. The goal is met only when this conversation shows every job and every extra in night.md either done, with the output of its check, or blocked after three really different tries, and the morning report is the last message. A blocked job never makes the goal impossible: take the next job. The goal is also met when a printed date is past the stop time in night.md and the morning report is written."
