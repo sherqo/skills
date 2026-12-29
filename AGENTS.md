@@ -15,7 +15,20 @@ When I ask you to commit, push or ship something, don't put it on main, even if 
 
 - Make a branch, push it and open a pull request in one go, without asking again.
 - One job is one small pull request. Unrelated changes go in another one.
-- The title is what the commit on main will say: short and plain. The text is a few lines: what changed and how you checked it.
+- If the project has its own pull request format (template, CONTRIBUTING), follow it. If not, use this one, and leave out a part that has nothing to say:
+
+  ```markdown
+  Title: what the commit on main will say, short and plain ("Fix login crash on empty password")
+
+  What changed and why, in 1 to 3 sentences.
+
+  - Only the changes a reviewer should look at
+
+  **Checked:** what I ran and what happened. **Not checked:** what I didn't.
+
+  Closes #12
+  ```
+- Add the labels, milestone, assignee and reviewer the project already uses. Don't invent new ones.
 - Merge only when I say so, always squashed: `gh pr merge --squash`. Then go back to main and pull. Keep the branch.
 - `~/ac/skills` is the exception. My tools read it live, so push to main there.
 
